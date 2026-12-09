@@ -4,7 +4,7 @@
 
 **KAsimov Cup**  
 동아리 대회에 출전한 로봇입니다. 저는 앞뒤 센서를 읽고 주행 방향을 바꾸는 코드를 짰습니다. 팀은 준우승했습니다.  
-[로봇 사진과 센서 연결](kasimov/README.md)
+[로봇 사진과 센서 연결](kasimov/README.md) · [주행 코드](kasimov/main_nano/main_nano.ino) · [후방 센서 코드](kasimov/color_nano/color_nano.ino)
 
 **FPGA 음악 반응 게임**  
 디지털시스템실험에서 둘이 만든 게임입니다. 저는 주로 Verilog 설계를 맡았습니다.  
